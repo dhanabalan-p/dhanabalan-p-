@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DHANABALAN P — Portfolio</title>
+  <meta name="description" content="Logistics & Supply Chain Associate Trainee | Researcher & Data Analyst | Aspiring future logistics & policy analyst">
+  <style>
+    body {
+      font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 18px;
+      line-height: 1.6;
+      background: #fafafa;
+      color: #222;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 30px;
+    }
+    img.avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 12px;
+    }
+    h1 {
+      margin-bottom: 6px;
+      font-size: 2rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .projects {
+      display: grid;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #e0e0e0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: #1a4e8a;
+    }
+    .card p {
+      margin: 6px 0;
+    }
+    footer {
+      text-align: center;
+      color: #666;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #1a4e8a;
+      text-decoration: none;
+      border-bottom: 1px dashed #ccc;
+    }
+    a:hover {
+      color: #0b2c57;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Optional profile picture -->
+    <img class="avatar" src="avatar.jpg" alt="DHANABALAN P">
+    <h1>DHANABALAN P</h1>
+    <p>
+      Logistics & Supply Chain Associate Trainee | Researcher & Data Analyst | Aspiring future logistics & policy analyst  
+    </p>
+    <p>
+      <a href="mailto:youremail@example.com">youremail@example.com</a> · 
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> · 
+      <a href="https://github.com/YOUR-GITHUB">GitHub</a>
+    </p>
+  </header>
+
+  <h2>Selected Projects</h2>
+
+  <section class="projects">
+
+    <!-- Project 1 -->
+    <article class="card">
+      <h3>An Economic Valuation of Eco-Tourism: A Case Study from Suruli Waterfalls of Theni District, Tamil Nadu</h3>
+      <p><strong>Description:</strong></p>
+      <ul>
+        <li>Investigated visitor preferences and estimated the economic value of eco-tourism through WTP analysis and Travel Cost Method.</li>
+        <li>Quantified the direct and indirect benefits of eco-tourism, emphasizing the role of sustainable practices in regional economic growth.</li>
+      </ul>
+      <p>
+        <a href="#" target="_blank">View Full Report</a>
+      </p>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="card">
+      <h3>Forecasting Total Traffic Value of V.O Chidambaranar Port Authority</h3>
+      <p><strong>Description:</strong></p>
+      <ul>
+        <li>Analyzed key economic trends impacting port performance, focusing on trade volume and operational cost efficiency.</li>
+        <li>Developed comprehensive reports integrating research on port infrastructure and strategic development plans.</li>
+      </ul>
+      <p>
+        <a href="#" target="_blank">View Full Report</a>
+      </p>
+    </article>
+
+  </section>
+
+  <footer>
+    © <span id="year"></span> DHANABALAN P · Designed with ♥  
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
